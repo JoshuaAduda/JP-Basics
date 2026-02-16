@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(252, 252, 246);
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+}   
+h2{
+    text-decoration: underline;
+    text-align:center;
+    color:blue;
+    text-decoration-color: black;
+    text-orientation: sideways-right;
+}
+table{
+    /* border-width: 1px;
+    border-style: double;
+    border-color: gold; */
+    border: 1px double darkgoldenrod;
+    margin: auto;
+    width: 50%;
+}
+th{
+    border: 1px solid black;
+}
+td{
+    border: 1px solid navy;
+}
+h3{
+    text-align: center;
+    color: brown;
+    text-decoration: underline;
+
+}
+p{
+    text-align: center;
+    font-size: large;
+}
+#one{
+    color: rgb(24, 221, 17);
+}
+h1{
+    text-align: center;
+    color: rgb(212, 212, 17);
+        text-decoration: underline;
+}

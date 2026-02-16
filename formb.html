@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Student registration form</h3>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for="fname">FirstName:</label>
+        <input type="text" id="fname" required><br><br>
+        <label for="lname">LastName:</label>
+        <input type="text" id="lname" required><br><br>
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" required><br><br>
+        <label for="phone">Phonenumber:</label>
+        <input type="tel" id="phone" required><br><br>
+        <label for="date">Date of birth:</label>
+        <input type="date" id="date"><br><br>
+        <label>Gender:</label><br>
+        <input type="radio"id="male" name="gender">
+        <label for="male">Male</label><br>
+       <input type="radio"id="female" name="gender">
+       <label for="female">Female</label><br><br>
+       </fieldset>
+       <fieldset>
+        <legend>Academic Information</legend>
+       <label for="course">courses:</label>
+       <select id="course">
+        <option value="cyber">Cybersecurity</option>
+        <option value="fullstack">Fullstack</option>
+        <option value="datascience">Datascience</option>
+        <option value="AI">Artificial Intelligence</option>
+       </select><br>
+       <label for="">Agree to terms and condition </label>
+       <input type="checkbox" id="terms"><br><br>
+       <label for="file">Upload files</label>
+       <input type="file" id="file" accept="image/*"><br><br>
+          </fieldset>
+        <input type="submit" value="REGISTER">
+        <input type="reset" value="CLEAR">
+     
+    </form>
+</body>
+</html>
